@@ -11,7 +11,7 @@ Independent [Agent Skills](https://agentskills.io/) for software design and main
 | [Data Model Blueprint](https://github.com/happycloudwtf/data-model-blueprint) | What is stored, what must remain true, and how to migrate | GitHub |
 | [UI Consistency Blueprint](https://github.com/happycloudwtf/ui-consistency-blueprint) | Which interface conventions, patterns and states to reuse | GitHub |
 | [Security Blueprint](https://github.com/happycloudwtf/security-blueprint) | What must be protected and how to verify defensive controls | GitHub |
-| [Documentation Blueprint](https://github.com/happycloudwtf/documentation-blueprint) | What readers need and where to maintain it | GitHub |
+| [Documentation Blueprint](https://github.com/happycloudwtf/documentation-blueprint) | What readers need and where to maintain it; keep docs and agent handoff links current during work | GitHub |
 | [Workflow Blueprint](https://github.com/happycloudwtf/workflow-blueprint) | Which business state transitions are valid and how recovery works | GitHub |
 | [Event Architecture Blueprint](https://github.com/happycloudwtf/event-architecture-blueprint) | What asynchronous delivery, ordering, and replay can guarantee | GitHub |
 | Configuration Blueprint | Where settings come from and how defaults, flags, and secret references work | Local; publication pending |
