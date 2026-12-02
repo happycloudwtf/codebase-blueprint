@@ -1,0 +1,24 @@
+# Blueprint Skills
+
+Independent [Agent Skills](https://agentskills.io/) for software design and maintenance. Install only what you need; none requires another skill or a runtime. Discovery and automatic activation depend on the client. If a skill is not selected, name it explicitly.
+
+| Skill | Use it to decide | Status |
+| --- | --- | --- |
+| [Codebase Blueprint](https://github.com/happycloudwtf/codebase-blueprint) | Where files, modules, and deployables live | GitHub |
+| [Product Structure Blueprint](https://github.com/happycloudwtf/product-structure-blueprint) | What equivalent application entities share and how they vary | GitHub |
+| [Feature Blueprint](https://github.com/happycloudwtf/feature-blueprint) | What to deliver, in what slices, and how to verify acceptance | GitHub |
+| [API Contract Blueprint](https://github.com/happycloudwtf/api-contract-blueprint) | What callers can rely on across interface versions | GitHub |
+| [Data Model Blueprint](https://github.com/happycloudwtf/data-model-blueprint) | What is stored, what must remain true, and how to migrate | GitHub |
+| [UI Consistency Blueprint](https://github.com/happycloudwtf/ui-consistency-blueprint) | Which interface conventions, patterns and states to reuse | GitHub |
+| [Security Blueprint](https://github.com/happycloudwtf/security-blueprint) | What must be protected and how to verify defensive controls | GitHub |
+| [Documentation Blueprint](https://github.com/happycloudwtf/documentation-blueprint) | What readers need and where to maintain it | GitHub |
+| [Workflow Blueprint](https://github.com/happycloudwtf/workflow-blueprint) | Which business state transitions are valid and how recovery works | GitHub |
+| [Event Architecture Blueprint](https://github.com/happycloudwtf/event-architecture-blueprint) | What asynchronous delivery, ordering, and replay can guarantee | GitHub |
+| Configuration Blueprint | Where settings come from and how defaults, flags, and secret references work | Local; publication pending |
+| Integration Blueprint | How to connect a provider and handle failure at its boundary | Local; publication pending |
+
+## Combining skills
+
+Start with the immediate task, not the entire catalog. For a feature spanning several layers, use Feature Blueprint to define the outcome and acceptance criteria, then consult only the skills covering changed boundaries. Carry findings forward as links to the repository's existing contracts and decisions, not as duplicate documents. A companion skill is advisory; it does not grant authorization or expand the user’s request.
+
+Example: adding a sales toggle to OBS widgets. Product Structure defines who supports it and its common shape; Security specifies who is authorized to act; API Contract defines caller-visible behavior; Data Model defines persistence if it changes; UI Consistency defines controls and feedback. Use Workflow only if this introduces meaningful business transitions, and Event Architecture only if there are asynchronous consumers. Codebase Blueprint places the changes; Documentation Blueprint updates the affected reader-facing guides.
