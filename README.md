@@ -61,6 +61,10 @@ Use Codebase Blueprint to inspect this repository and propose a maintainable arc
 7. Document the project map at the root.
 8. Make migrations incremental and verifiable.
 
+## Blueprint collection
+
+Use this skill for repository layout and dependency boundaries. For entity shapes, feature planning, API contracts, storage, and other concerns, see the [Blueprint Skills catalog](BLUEPRINTS.md). Each skill can be installed independently.
+
 ## Repository
 
 [github.com/happycloudwtf/codebase-blueprint](https://github.com/happycloudwtf/codebase-blueprint)
