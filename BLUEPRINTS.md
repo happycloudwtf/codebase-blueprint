@@ -25,6 +25,7 @@ Independent [Agent Skills](https://agentskills.io/) for software design and main
 | [Performance Blueprint](https://github.com/happycloudwtf/performance-blueprint) | What to measure, where performance degrades, and how to verify improvements | GitHub |
 | [Localization Blueprint](https://github.com/happycloudwtf/localization-blueprint) | How language, regional conventions, and fallback behave | GitHub |
 | [Search & Discovery Blueprint](https://github.com/happycloudwtf/search-discovery-blueprint) | Where authoritative code and docs live and what a change may affect | GitHub |
+| [Graphify (external)](https://github.com/Graphify-Labs/graphify) | How repository concepts and cross-file relationships connect during orientation and investigation | External |
 | [Refactoring Blueprint](https://github.com/happycloudwtf/refactoring-blueprint) | How to improve structure without changing observable behavior | GitHub |
 | [Accessibility Blueprint](https://github.com/happycloudwtf/accessibility-blueprint) | How to make interfaces accessible and verify real user journeys | GitHub |
 | [Context Memory Blueprint](https://github.com/happycloudwtf/context-memory-blueprint) | What to retain, where to save it, and how to recover it after compaction | GitHub |
