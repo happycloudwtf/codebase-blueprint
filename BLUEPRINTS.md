@@ -14,8 +14,9 @@ Independent [Agent Skills](https://agentskills.io/) for software design and main
 | [Documentation Blueprint](https://github.com/happycloudwtf/documentation-blueprint) | What readers need and where to maintain it; keep docs and agent handoff links current during work | GitHub |
 | [Workflow Blueprint](https://github.com/happycloudwtf/workflow-blueprint) | Which business state transitions are valid and how recovery works | GitHub |
 | [Event Architecture Blueprint](https://github.com/happycloudwtf/event-architecture-blueprint) | What asynchronous delivery, ordering, and replay can guarantee | GitHub |
-| Configuration Blueprint | Where settings come from and how defaults, flags, and secret references work | Local; publication pending |
-| Integration Blueprint | How to connect a provider and handle failure at its boundary | Local; publication pending |
+| [Configuration Blueprint](https://github.com/happycloudwtf/configuration-blueprint) | Where settings come from and how defaults, flags, and secret references work | GitHub |
+| [Integration Blueprint](https://github.com/happycloudwtf/integration-blueprint) | How to connect a provider and handle failure at its boundary | GitHub |
+| [Observability Blueprint](https://github.com/happycloudwtf/observability-blueprint) | How logs, metrics, traces, health checks, audit events, dashboards, and alerts stay consistent and actionable | GitHub |
 
 ## Combining skills
 
@@ -25,7 +26,7 @@ Example: adding a sales toggle to OBS widgets. Product Structure defines who sup
 
 ## Keep project context across sessions
 
-Update authoritative project docs in the same implementation slice as the change they describe. Use the project's instruction entry point to link to the exact skill and project document for each recurring task. This catalog repository demonstrates shared routing in [`AGENTS.md`](AGENTS.md) and a thin Claude Code adapter in [`CLAUDE.md`](CLAUDE.md). For setup and a resume-without-chat check, see [Documentation Blueprint](https://github.com/happycloudwtf/documentation-blueprint/blob/main/SKILL.md#5-make-context-recoverable).
+Update authoritative project docs in the same implementation slice as the change they describe. Use the project's instruction entry point to link to the exact skill and project document for each recurring task. The [Blueprint Skills hub](https://github.com/happycloudwtf/blueprint-skills) mirrors this map for discovery. This catalog repository demonstrates shared routing in [`AGENTS.md`](AGENTS.md) and a thin Claude Code adapter in [`CLAUDE.md`](CLAUDE.md). For setup and a resume-without-chat check, see [Documentation Blueprint](https://github.com/happycloudwtf/documentation-blueprint/blob/main/SKILL.md#5-make-context-recoverable).
 
 ## Manual smoke checks
 
@@ -38,3 +39,4 @@ Use these prompts in a disposable project or in read-only design mode. They chec
 | Add a widget list with asynchronous filtering and a restricted sales action. | Reuse an existing list pattern; cover loading, empty, error, and permission states; demonstrate keyboard/focus behavior and preserve server-side enforcement. |
 | A queued payment times out after the provider might have processed it; a completion event is delivered twice. | Treat the provider outcome as unknown, reconcile before retry, and prove that duplicate delivery cannot cause a second business effect. Distinguish business state from message acknowledgment. |
 | Add a production flag and update the onboarding guide. | Specify the flag's default, failure behavior, owner, and retirement condition. Verify setup instructions against tracked configuration without exposing secrets. |
+
