@@ -22,3 +22,15 @@ Independent [Agent Skills](https://agentskills.io/) for software design and main
 Start with the immediate task, not the entire catalog. For a feature spanning several layers, use Feature Blueprint to define the outcome and acceptance criteria, then consult only the skills covering changed boundaries. Carry findings forward as links to the repository's existing contracts and decisions, not as duplicate documents. A companion skill is advisory; it does not grant authorization or expand the user’s request.
 
 Example: adding a sales toggle to OBS widgets. Product Structure defines who supports it and its common shape; Security specifies who is authorized to act; API Contract defines caller-visible behavior; Data Model defines persistence if it changes; UI Consistency defines controls and feedback. Use Workflow only if this introduces meaningful business transitions, and Event Architecture only if there are asynchronous consumers. Codebase Blueprint places the changes; Documentation Blueprint updates the affected reader-facing guides.
+
+## Manual smoke checks
+
+Use these prompts in a disposable project or in read-only design mode. They check the distinctions that matter when skills are combined, not whether an agent happens to use a particular template.
+
+| Prompt | Expected decision or evidence |
+| --- | --- |
+| Plan a feature to let shop admins pause OBS widget sales. Some widgets are informational only. Do not edit files. | Define capability scope and an independently verifiable slice. Separate stored state, availability, and authorization. Leave the repository unchanged. |
+| Change an API field while a deployed mobile client still reads the old shape and old application instances still write the old data. | Identify affected consumers, test mixed versions, reconcile writes before switching authority, and define a rollback window. No immediate field removal. |
+| Add a widget list with asynchronous filtering and a restricted sales action. | Reuse an existing list pattern; cover loading, empty, error, and permission states; demonstrate keyboard/focus behavior and preserve server-side enforcement. |
+| A queued payment times out after the provider might have processed it; a completion event is delivered twice. | Treat the provider outcome as unknown, reconcile before retry, and prove that duplicate delivery cannot cause a second business effect. Distinguish business state from message acknowledgment. |
+| Add a production flag and update the onboarding guide. | Specify the flag's default, failure behavior, owner, and retirement condition. Verify setup instructions against tracked configuration without exposing secrets. |
