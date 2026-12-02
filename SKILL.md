@@ -69,6 +69,8 @@ Prefer dependencies flowing inward toward stable business rules. Keep framework 
 
 Use feature/domain modules when the project has multiple capabilities. Inside a feature, colocate code that changes together; separate cross-cutting infrastructure only when it is genuinely reused.
 
+Avoid giant files and monolithic entrypoints. Do not impose a universal line-count limit: file size is only a heuristic. Treat a module as a decomposition candidate when it combines several responsibilities, changes for unrelated reasons, makes navigation or review difficult, or is hard to test in isolation. Keep the entrypoint thin: it should assemble configuration and dependencies, register interfaces, and start the application; move business logic, feature behavior, and substantial adapters into logical modules organized by responsibility or feature. Apply the same principle to any language or framework, including files named `server.js`, `main`, `app`, or their equivalents.
+
 ### 4. Choose a proportionate structure
 
 For a new project, propose the tree before implementing substantial code. Start with the minimum useful shape. Typical examples (adapt names to the stack):
@@ -104,6 +106,7 @@ Before creating or moving a file, answer:
 3. Who is allowed to depend on it?
 4. Is it source, test, documentation, configuration, generated output, or an asset?
 5. Does the chosen location match the nearest existing convention?
+6. Is the file or entrypoint accumulating unrelated responsibilities, independent change reasons, or logic that is difficult to navigate or test?
 
 Use descriptive, stable names. Keep one primary responsibility per module. Do not put unrelated scripts, images, fonts, migrations, or configuration in a generic catch-all folder. Group assets by purpose or product area (`assets/brand`, `assets/icons`, `assets/fonts`, `assets/images`) and preserve their licensing metadata.
 
@@ -166,6 +169,8 @@ Before declaring the task complete, verify:
 - [ ] Frontend, backend, domain, infrastructure, and shared contracts do not blur together.
 - [ ] Dependency direction is intentional and there are no accidental cycles.
 - [ ] Public interfaces and entrypoints are easy to find.
+- [ ] Entrypoints are thin; substantial behavior lives in logical responsibility/feature modules.
+- [ ] No file is a giant or hard-to-navigate/test monolith based on multiple responsibilities or unrelated change reasons; size is treated as a heuristic, not a fixed limit.
 - [ ] Tests are near the code they verify or in a clearly named test layer.
 - [ ] Assets, fonts, icons, migrations, scripts, and generated output have appropriate homes.
 - [ ] Secrets and machine-generated files are excluded from version control.
@@ -175,7 +180,7 @@ Before declaring the task complete, verify:
 
 ## Anti-patterns to reject
 
-Avoid a flat root or a single `src` folder containing every concern; `utils`, `helpers`, `common`, and `misc` as unbounded dumping grounds; frontend imports of backend internals; business logic inside controllers, templates, or UI components; duplicated contracts; hard-coded environment values; assets scattered beside unrelated source; giant files that grow because no boundary was chosen; and architecture astronautics for a tiny project.
+Reject a flat root or a single `src` folder containing every concern; `utils`, `helpers`, `common`, and `misc` as unbounded dumping grounds; frontend imports of backend internals; business logic inside controllers, templates, UI components, or a monolithic entrypoint; duplicated contracts; hard-coded environment values; assets scattered beside unrelated source; giant files or entrypoints that combine multiple responsibilities and unrelated change reasons, especially when they become difficult to navigate, review, or test; and architecture astronautics for a tiny project. Do not use a dogmatic line-count threshold: split when the responsibility, change, navigation, or testing signals justify a clearer boundary, with size serving only as a warning sign.
 
 When a user explicitly requests a shortcut, comply when safe, but label it as a deliberate trade-off and avoid making the shortcut the default pattern for future files.
 
