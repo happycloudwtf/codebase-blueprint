@@ -23,6 +23,10 @@ Start with the immediate task, not the entire catalog. For a feature spanning se
 
 Example: adding a sales toggle to OBS widgets. Product Structure defines who supports it and its common shape; Security specifies who is authorized to act; API Contract defines caller-visible behavior; Data Model defines persistence if it changes; UI Consistency defines controls and feedback. Use Workflow only if this introduces meaningful business transitions, and Event Architecture only if there are asynchronous consumers. Codebase Blueprint places the changes; Documentation Blueprint updates the affected reader-facing guides.
 
+## Keep project context across sessions
+
+Update authoritative project docs in the same implementation slice as the change they describe. Use the project's instruction entry point to link to the exact skill and project document for each recurring task. This catalog repository demonstrates shared routing in [`AGENTS.md`](AGENTS.md) and a thin Claude Code adapter in [`CLAUDE.md`](CLAUDE.md). For setup and a resume-without-chat check, see [Documentation Blueprint](https://github.com/happycloudwtf/documentation-blueprint/blob/main/SKILL.md#5-make-context-recoverable).
+
 ## Manual smoke checks
 
 Use these prompts in a disposable project or in read-only design mode. They check the distinctions that matter when skills are combined, not whether an agent happens to use a particular template.
