@@ -17,6 +17,7 @@ Independent [Agent Skills](https://agentskills.io/) for software design and main
 | [Configuration Blueprint](https://github.com/happycloudwtf/configuration-blueprint) | Where settings come from and how defaults, flags, and secret references work | GitHub |
 | [Integration Blueprint](https://github.com/happycloudwtf/integration-blueprint) | How to connect a provider and handle failure at its boundary | GitHub |
 | [Observability Blueprint](https://github.com/happycloudwtf/observability-blueprint) | How logs, metrics, traces, health checks, audit events, dashboards, and alerts stay consistent and actionable | GitHub |
+| [Project Roadmap Blueprint](https://github.com/happycloudwtf/project-roadmap-blueprint) | How the living project plan is structured, prioritized, updated, and kept synchronized with verified work | GitHub |
 
 ## Combining skills
 
