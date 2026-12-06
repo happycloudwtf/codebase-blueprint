@@ -4,7 +4,7 @@ Independent [Agent Skills](https://agentskills.io/) for software design and main
 
 | Skill | Use it to decide | Status |
 | --- | --- | --- |
-| [Codebase Blueprint](https://github.com/happycloudwtf/codebase-blueprint) | Where files, modules, and deployables live | GitHub |
+| [Codebase Blueprint](https://github.com/happycloudwtf/codebase-blueprint) | Where files, modules, and deployables live when structural decisions are needed | GitHub |
 | [Product Structure Blueprint](https://github.com/happycloudwtf/product-structure-blueprint) | What equivalent application entities share and how they vary | GitHub |
 | [Feature Blueprint](https://github.com/happycloudwtf/feature-blueprint) | What to deliver, in what slices, and how to verify acceptance | GitHub |
 | [API Contract Blueprint](https://github.com/happycloudwtf/api-contract-blueprint) | What callers can rely on across interface versions | GitHub |
@@ -17,7 +17,7 @@ Independent [Agent Skills](https://agentskills.io/) for software design and main
 | [Configuration Blueprint](https://github.com/happycloudwtf/configuration-blueprint) | Where settings come from and how defaults, flags, and secret references work | GitHub |
 | [Integration Blueprint](https://github.com/happycloudwtf/integration-blueprint) | How to connect a provider and handle failure at its boundary | GitHub |
 | [Observability Blueprint](https://github.com/happycloudwtf/observability-blueprint) | How logs, metrics, traces, health checks, audit events, dashboards, and alerts stay consistent and actionable | GitHub |
-| [Project Roadmap Blueprint](https://github.com/happycloudwtf/project-roadmap-blueprint) | How the living project plan is structured, prioritized, updated, and kept synchronized with verified work | GitHub |
+| [Project Roadmap Blueprint](https://github.com/happycloudwtf/project-roadmap-blueprint) | How an explicitly needed project plan is prioritized, updated, and synchronized with verified work | GitHub |
 | [Git Operations Blueprint](https://github.com/happycloudwtf/git-operations-blueprint) | What to commit or publish, how to verify Git operations, and what must stay local | GitHub |
 | [Testing & Quality Blueprint](https://github.com/happycloudwtf/testing-quality-blueprint) | Which risks to test and what evidence is sufficient | GitHub |
 | [CI/CD Blueprint](https://github.com/happycloudwtf/ci-cd-blueprint) | How automated checks, builds, and artifact promotion are gated | GitHub |
@@ -29,6 +29,7 @@ Independent [Agent Skills](https://agentskills.io/) for software design and main
 | [Refactoring Blueprint](https://github.com/happycloudwtf/refactoring-blueprint) | How to improve structure without changing observable behavior | GitHub |
 | [Accessibility Blueprint](https://github.com/happycloudwtf/accessibility-blueprint) | How to make interfaces accessible and verify real user journeys | GitHub |
 | [Context Memory Blueprint](https://github.com/happycloudwtf/context-memory-blueprint) | What to retain, where to save it, and how to recover it after compaction | GitHub |
+| [Web Reference Blueprint](https://github.com/happycloudwtf/web-reference-blueprint) | How to capture a site's layout, delivered code, and interactions for later reference | GitHub |
 
 ## Combining skills
 

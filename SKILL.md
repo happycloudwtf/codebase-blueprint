@@ -1,6 +1,6 @@
 ---
 name: codebase-blueprint
-description: Universal project architecture and codebase organization skill. Use automatically when creating a project, adding a feature or file, splitting a monolith, refactoring structure, choosing where code/assets/configuration/tests/docs should live, reviewing maintainability, or documenting an unfamiliar repository. Works across languages, frameworks, platforms, and domains. Inspect the existing project first, preserve intentional conventions, choose a proportionate architecture, keep boundaries explicit, and maintain a root project map for navigation.
+description: Design and review project architecture and codebase organization across languages and platforms. Use when choosing or changing module boundaries, dependency direction, file placement, project layout, or a repository map, including a new project or structural refactor. For routine edits with an established location, follow existing conventions without requiring a separate architecture exercise. Inspect first, preserve intentional conventions, and choose a proportionate structure.
 ---
 
 # Codebase Blueprint
@@ -73,25 +73,7 @@ Avoid giant files and monolithic entrypoints. Do not impose a universal line-cou
 
 ### 4. Choose a proportionate structure
 
-For a new project, propose the tree before implementing substantial code. Start with the minimum useful shape. Typical examples (adapt names to the stack):
-
-```text
-project/
-├── PROJECT.md                 # project map: where things live and how they connect
-├── README.md
-├── docs/                      # decisions, requirements, operations, API guides
-├── apps/                      # deployable applications (when there is more than one)
-│   ├── web/                   # UI, routes/pages, components, client state
-│   └── api/                   # transport, use cases, domain, adapters
-├── packages/                  # intentionally reusable libraries/contracts
-│   └── contracts/
-├── src/                       # use instead of apps/ for a single application
-├── tests/                     # integration/e2e; unit tests may be colocated
-├── assets/                    # images, icons, fonts, media (never random root files)
-├── scripts/                   # developer/automation scripts, grouped by purpose
-├── config/                    # non-secret configuration and schemas
-└── infrastructure/            # deployment, containers, IaC, observability
-```
+For a new project, propose the tree before implementing substantial code. Start with the minimum useful shape. When a concrete example would help, read [layout and project map examples](references/layout-examples.md) and adapt them to the stack.
 
 Do not create empty speculative folders. A folder earns its place when it clarifies a boundary or already contains related work. Keep generated output in ignored build/cache directories and keep secrets outside version control.
 
@@ -114,37 +96,7 @@ For web projects, keep HTML/templates, styles, behavior, and assets in their app
 
 ### 6. Document the map
 
-Maintain `PROJECT.md` at the repository root. If the project already has an equivalent map (`ARCHITECTURE.md`, `AGENTS.md`, or a documented README section), update it rather than creating a competing source of truth. `PROJECT.md` should be concise and current:
-
-```markdown
-# Project Map
-
-## Purpose
-What the system does and its deployable units.
-
-## Structure
-- `src/` — application source; entrypoint: `src/...`
-- `apps/web/` — frontend; communicates with API through `packages/contracts/`
-- `apps/api/` — backend and external adapters
-- `packages/` — reusable code with dependency rules
-- `tests/` — integration and end-to-end tests
-- `docs/` — decisions and operational documentation
-- `assets/` — tracked static resources
-
-## Dependency Rules
-- UI depends on contracts, never backend internals.
-- Domain does not depend on transport or infrastructure.
-- Shared packages stay framework-light.
-
-## Change Guide
-Where to add a feature, endpoint, component, test, migration, asset, and configuration.
-
-## Commands
-Install, develop, test, lint, build, and deploy commands.
-
-## Decisions
-Short links or references to important architecture decisions.
-```
+Maintain `PROJECT.md` at the repository root. If the project already has an equivalent map (`ARCHITECTURE.md`, `AGENTS.md`, or a documented README section), update it rather than creating a competing source of truth. Keep the map concise and current; when drafting one, consult the optional [project map example](references/layout-examples.md#project-map).
 
 Update the map whenever a boundary, entrypoint, command, or important directory changes. Keep it navigational, not a duplicate of every file.
 
@@ -199,10 +151,4 @@ Keep implementation-focused tasks implementation-focused; provide the full forma
 
 ## Documentation and context continuity
 
-Keep documentation current during the work, not in a final cleanup pass. When a change affects behavior, structure, contracts, data, operations, security, or user-visible behavior, update the nearest authoritative project document in the same slice and record the verification result. If no documented claim changed, do not create noise.
-
-Use the project's existing instruction entry point for agent navigation. Prefer one shared root `AGENTS.md` when the project uses it; for Claude Code, respect the existing `CLAUDE.md` and use `@AGENTS.md` only when supported and appropriate; for OpenCode and other clients, follow their documented instruction-file discovery. Do not create duplicate instruction files merely because several clients exist.
-
-In that entry point, maintain a short routing table with concrete links: the exact skill name and URL/path to its `SKILL.md`, the relevant project document path/section, and when to consult it. Link to the actual checked-out file for project-local skills and to a reviewed repository URL or pinned revision for external skills. Links route context; they do not imply that a client will automatically load another skill.
-
-Before handoff or expected context compaction, update the existing issue, plan, PR, or task record with: objective and non-goals; decisions and reasons; exact changed paths; relevant skill/document links; commands and results; unresolved questions; and one concrete next action. Never put secrets, private prompts, or unverified assumptions in these records. On resume, read the project instruction entry point, then the task record and only the linked sources needed for the next action. Confirm important facts against the current files and diff; treat summaries as pointers, not authority.
+Update affected authoritative documentation and verification evidence in the same slice; do not create documentation when no claim changed. Use existing client-discovered instructions and, when needed, maintain concise links to exact skills and project sources without duplicating instructions or assuming links load skills. Before handoff or compaction, record scope, decisions, changed paths, relevant links, checks and results, open questions, and a concrete next action in the existing task record. Exclude secrets, private prompts, and unverified assumptions. On resume, read applicable instructions, the record, and relevant sources; verify important facts against current files and diff.
