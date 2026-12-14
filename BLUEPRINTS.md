@@ -9,7 +9,11 @@ Independent [Agent Skills](https://agentskills.io/) for software design and main
 | [Feature Blueprint](https://github.com/happycloudwtf/feature-blueprint) | What to deliver, in what slices, and how to verify acceptance | GitHub |
 | [API Contract Blueprint](https://github.com/happycloudwtf/api-contract-blueprint) | What callers can rely on across interface versions | GitHub |
 | [Data Model Blueprint](https://github.com/happycloudwtf/data-model-blueprint) | What is stored, what must remain true, and how to migrate | GitHub |
+| [SQL Query Blueprint](https://github.com/happycloudwtf/sql-query-blueprint) | How to write, verify, tune, and safely run SQL against a known schema | GitHub |
+| [Database Operations Blueprint](https://github.com/happycloudwtf/database-operations-blueprint) | Where SQL lives, how to access and restore it, and where to record that information | GitHub |
+| [Redis Blueprint](https://github.com/happycloudwtf/redis-blueprint) | Whether to use Redis, what to store, and how keys behave under expiry, eviction, or failure | GitHub |
 | [UI Consistency Blueprint](https://github.com/happycloudwtf/ui-consistency-blueprint) | Which interface conventions, patterns and states to reuse | GitHub |
+| [Design Direction Blueprint](https://github.com/happycloudwtf/design-direction-blueprint) | What a website or app should look like, through interviews, screenshots, and approved rules in `DESIGN.md` | GitHub |
 | [Security Blueprint](https://github.com/happycloudwtf/security-blueprint) | What must be protected and how to verify defensive controls | GitHub |
 | [Documentation Blueprint](https://github.com/happycloudwtf/documentation-blueprint) | What readers need and where to maintain it; keep docs and agent handoff links current during work | GitHub |
 | [Workflow Blueprint](https://github.com/happycloudwtf/workflow-blueprint) | Which business state transitions are valid and how recovery works | GitHub |
@@ -32,6 +36,8 @@ Independent [Agent Skills](https://agentskills.io/) for software design and main
 | [Web Reference Blueprint](https://github.com/happycloudwtf/web-reference-blueprint) | How to capture a site's layout, delivered code, and interactions for later reference | GitHub |
 
 ## Combining skills
+
+For the routing table, see the [collection guide](https://github.com/happycloudwtf/blueprint-skills/blob/main/GUIDE.md). Start with one primary skill for the immediate question. Open a companion only when a specific decision or check needs it; links are not dependencies or instructions to load everything. Read the relevant section of an authoritative project record rather than loading its entire history.
 
 Start with the immediate task, not the entire catalog. For a feature spanning several layers, use Feature Blueprint to define the outcome and acceptance criteria, then consult only the skills covering changed boundaries. Carry findings forward as links to the repository's existing contracts and decisions, not as duplicate documents. A companion skill is advisory; it does not grant authorization or expand the user’s request.
 

@@ -18,7 +18,7 @@ Apply this skill silently during normal implementation work. Do not pause a smal
 Use this workflow when:
 
 - starting a new project or selecting a project layout;
-- adding a new file, feature, integration, asset, test, migration, or configuration;
+- adding something when its structural placement, ownership, or dependency direction is not already established;
 - changing frontend/backend/service boundaries;
 - cleaning up a flat folder, monolith, duplicated code, or misplaced assets;
 - reviewing whether a proposed structure will remain maintainable;
