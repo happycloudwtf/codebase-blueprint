@@ -23,6 +23,7 @@ Independent [Agent Skills](https://agentskills.io/) for software design and main
 | [Observability Blueprint](https://github.com/happycloudwtf/observability-blueprint) | How logs, metrics, traces, health checks, audit events, dashboards, and alerts stay consistent and actionable | GitHub |
 | [Project Roadmap Blueprint](https://github.com/happycloudwtf/project-roadmap-blueprint) | How an explicitly needed project plan is prioritized, updated, and synchronized with verified work | GitHub |
 | [Git Operations Blueprint](https://github.com/happycloudwtf/git-operations-blueprint) | What to commit or publish, how to verify Git operations, and what must stay local | GitHub |
+| [Project Automation Blueprint](https://github.com/happycloudwtf/project-automation-blueprint) | Which repeated project tasks are worth automating, how to create safe reusable commands, and where to document their use | GitHub |
 | [Testing & Quality Blueprint](https://github.com/happycloudwtf/testing-quality-blueprint) | Which risks to test and what evidence is sufficient | GitHub |
 | [CI/CD Blueprint](https://github.com/happycloudwtf/ci-cd-blueprint) | How automated checks, builds, and artifact promotion are gated | GitHub |
 | [Deployment Blueprint](https://github.com/happycloudwtf/deployment-blueprint) | How a version rolls out, when to stop, and how to recover | GitHub |
